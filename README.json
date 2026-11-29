@@ -16,10 +16,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2023,
+            "open_issues": 2024,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39568,
+            "stars": 39578,
             "topics": [
               "ai",
               "machine-learning",
@@ -44,7 +44,7 @@
             "open_issues": 1278,
             "owner": "deepinsight",
             "repo": "insightface",
-            "stars": 30321,
+            "stars": 30323,
             "topics": [
               "age-estimation",
               "arcface",
@@ -76,7 +76,7 @@
             "open_issues": 360,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15312,
+            "stars": 15314,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -97,7 +97,7 @@
             "open_issues": 89,
             "owner": "NVIDIA",
             "repo": "semantic-segmentation",
-            "stars": 1835,
+            "stars": 1834,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -4091,7 +4091,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:22:45.258Z",
+    "last_updated": "2026-11-29T03:22:14.859Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Learning with Noisy Labels",
