@@ -15,11 +15,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:08:00Z",
-            "open_issues": 2026,
+            "last_commit": "2026-12-31T22:00:05Z",
+            "open_issues": 2058,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39630,
+            "stars": 39986,
             "topics": [
               "ai",
               "machine-learning",
@@ -36,24 +36,22 @@
           "repo_info": {
             "archived": false,
             "description": "State-of-the-art 2D and 3D Face Analysis Project",
-            "homepage": "https://insightface.ai",
+            "homepage": "https://www.insightface.ai",
             "id": 102057483,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-10-19T07:54:01Z",
-            "open_issues": 1279,
+            "last_commit": "2027-01-01T07:17:33Z",
+            "open_issues": 1282,
             "owner": "deepinsight",
             "repo": "insightface",
-            "stars": 30349,
+            "stars": 30528,
             "topics": [
               "age-estimation",
               "arcface",
               "face-alignment",
               "face-detection",
               "face-recognition",
-              "mxnet",
-              "oneflow",
-              "paddlepaddle",
+              "face-swap-tool",
               "pytorch",
               "retinaface"
             ]
@@ -73,10 +71,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-06-17T13:51:27Z",
-            "open_issues": 359,
+            "open_issues": 366,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15330,
+            "stars": 15410,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -118,7 +116,7 @@
             "open_issues": 15,
             "owner": "facebookresearch",
             "repo": "mixup-cifar10",
-            "stars": 1193,
+            "stars": 1192,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -254,11 +252,11 @@
             "id": 236876113,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-24T13:03:02Z",
+            "last_commit": "2026-12-12T06:53:44Z",
             "open_issues": 9,
             "owner": "layumi",
             "repo": "Seg-Uncertainty",
-            "stars": 397,
+            "stars": 396,
             "topics": [
               "cityscapes",
               "domain-adaptation",
@@ -348,7 +346,7 @@
             "open_issues": 8,
             "owner": "xjtushujun",
             "repo": "meta-weight-net",
-            "stars": 297,
+            "stars": 298,
             "topics": [
               "class-imbalance",
               "meta-learning",
@@ -374,7 +372,7 @@
             "open_issues": 9,
             "owner": "uber-research",
             "repo": "learning-to-reweight-examples",
-            "stars": 271,
+            "stars": 272,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -551,7 +549,7 @@
             "open_issues": 1,
             "owner": "HanxunH",
             "repo": "Active-Passive-Losses",
-            "stars": 142,
+            "stars": 143,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -992,7 +990,7 @@
             "open_issues": 1,
             "owner": "takuhirok",
             "repo": "rGAN",
-            "stars": 96,
+            "stars": 95,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -1175,7 +1173,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2022-09-28T17:27:26Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "microsoft",
             "repo": "MLC",
             "stars": 87,
@@ -1375,7 +1373,7 @@
             "open_issues": 5,
             "owner": "moucheng2017",
             "repo": "Med-Noisy-Labels",
-            "stars": 75,
+            "stars": 76,
             "topics": [
               "noisy-labels",
               "segmentation"
@@ -1521,8 +1519,8 @@
             "id": 474201764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2024-10-10T01:36:08Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-10T17:51:07Z",
+            "open_issues": 4,
             "owner": "nazmul-karim170",
             "repo": "UNICON",
             "stars": 63,
@@ -1583,6 +1581,27 @@
         },
         {
           "node_type": "item",
+          "title": "2018-ICML - Dimensionality-Driven Learning with Noisy Labels. [Paper]",
+          "description": "xingjunm/dimensionality-driven-learning",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Code for paper \"Dimensionality-Driven Learning with Noisy Labels\" - ICML 2018",
+            "homepage": null,
+            "id": 135313331,
+            "language": "Python",
+            "license": null,
+            "last_commit": "2024-06-11T07:57:07Z",
+            "open_issues": 9,
+            "owner": "xingjunm",
+            "repo": "dimensionality-driven-learning",
+            "stars": 59,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T06:24:47.190Z"
+        },
+        {
+          "node_type": "item",
           "title": "2020-Arxiv - ProSelfLC: Progressive Self Label Correction for Training Robust Deep Neural Networks. [Paper]",
           "description": "XinshaoAmosWang/ProSelfLC-AT",
           "children": [],
@@ -1607,27 +1626,6 @@
               "semi-supervised-learning",
               "uncertainty"
             ]
-          },
-          "first_seen": "2026-08-28T06:24:47.190Z"
-        },
-        {
-          "node_type": "item",
-          "title": "2018-ICML - Dimensionality-Driven Learning with Noisy Labels. [Paper]",
-          "description": "xingjunm/dimensionality-driven-learning",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Code for paper \"Dimensionality-Driven Learning with Noisy Labels\" - ICML 2018",
-            "homepage": null,
-            "id": 135313331,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2024-06-11T07:57:07Z",
-            "open_issues": 9,
-            "owner": "xingjunm",
-            "repo": "dimensionality-driven-learning",
-            "stars": 58,
-            "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
         },
@@ -2990,7 +2988,7 @@
             "id": 271773796,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-06T19:10:49Z",
+            "last_commit": "2026-12-09T07:06:22Z",
             "open_issues": 0,
             "owner": "julilien",
             "repo": "LabelRelaxation",
@@ -3710,7 +3708,7 @@
             "open_issues": 1,
             "owner": "songhwanjun",
             "repo": "Awesome-Noisy-Labels",
-            "stars": 574,
+            "stars": 573,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -3786,7 +3784,7 @@
             "open_issues": 1,
             "owner": "weijiaheng",
             "repo": "Advances-in-Label-Noise-Learning",
-            "stars": 736,
+            "stars": 735,
             "topics": [
               "conference",
               "deep-learning",
@@ -3824,7 +3822,7 @@
             "open_issues": 1,
             "owner": "songhwanjun",
             "repo": "Awesome-Noisy-Labels",
-            "stars": 574,
+            "stars": 573,
             "topics": []
           },
           "first_seen": "2026-08-28T06:24:47.190Z"
@@ -3948,7 +3946,7 @@
             "open_issues": 5,
             "owner": "moucheng2017",
             "repo": "Med-Noisy-Labels",
-            "stars": 75,
+            "stars": 76,
             "topics": [
               "noisy-labels",
               "segmentation"
@@ -4091,7 +4089,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T17:55:09.424Z",
+    "last_updated": "2027-01-02T02:57:29.548Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources for Learning with Noisy Labels",
@@ -4103,7 +4101,7 @@
       "open_issues": 3,
       "owner": "subeeshvasu",
       "repo": "Awesome-Learning-with-Label-Noise",
-      "stars": 2716,
+      "stars": 2714,
       "topics": [
         "deep-neural-networks",
         "label-noise",

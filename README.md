@@ -22,11 +22,11 @@ A curated list of resources for Learning with Noisy Labels
 
 ## Papers & Code
 
-* 2020-CVPR - Distilling Effective Supervision From Severe Label Noise. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2020/html/Zhang_Distilling_Effective_Supervision_From_Severe_Label_Noise_CVPR_2020_paper.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/ieg) ⭐ 39,630 | 🐛 2,026 | 🌐 Jupyter Notebook | 📅 2026-12-02
+* 2020-CVPR - Distilling Effective Supervision From Severe Label Noise. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2020/html/Zhang_Distilling_Effective_Supervision_From_Severe_Label_Noise_CVPR_2020_paper.html) [\[Code\]](https://github.com/google-research/google-research/tree/master/ieg) ⭐ 39,986 | 🐛 2,058 | 🌐 Jupyter Notebook | 📅 2026-12-31
 
-* 2020-ECCV - Sub-center ArcFace: Boosting Face Recognition by Large-scale Noisy Web Faces. [\[Paper\]](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123560715.pdf) [\[Code\]](https://github.com/deepinsight/insightface) ⭐ 30,349 | 🐛 1,279 | 🌐 Python | 📅 2026-10-19
+* 2020-ECCV - Sub-center ArcFace: Boosting Face Recognition by Large-scale Noisy Web Faces. [\[Paper\]](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123560715.pdf) [\[Code\]](https://github.com/deepinsight/insightface) ⭐ 30,528 | 🐛 1,282 | 🌐 Python | 📅 2027-01-01
 
-* 2021 - An Instance-Dependent Simulation Framework for Learning with Label Noise. [\[Paper\]](https://arxiv.org/pdf/2107.11413v4.pdf) [\[Project Page\]](https://github.com/deepmind/deepmind-research/tree/master/noisy_label) ⭐ 15,330 | 🐛 359 | 🌐 Jupyter Notebook | 📅 2026-06-17
+* 2021 - An Instance-Dependent Simulation Framework for Learning with Label Noise. [\[Paper\]](https://arxiv.org/pdf/2107.11413v4.pdf) [\[Project Page\]](https://github.com/deepmind/deepmind-research/tree/master/noisy_label) ⭐ 15,410 | 🐛 366 | 🌐 Jupyter Notebook | 📅 2026-06-17
 
 * 2019-CVPR - Improving Semantic Segmentation via Video Propagation and Label Relaxation. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Zhu_Improving_Semantic_Segmentation_via_Video_Propagation_and_Label_Relaxation_CVPR_2019_paper.html) [\[Code\]](https://github.com/NVIDIA/semantic-segmentation) ⭐ 1,833 | 🐛 89 | 🌐 Python | 📅 2021-07-26
 
@@ -42,15 +42,15 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2019-CVPR - Devil is in the Edges: Learning Semantic Boundaries from Noisy Annotations. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Acuna_Devil_Is_in_the_Edges_Learning_Semantic_Boundaries_From_Noisy_CVPR_2019_paper.html) [\[Code\]](https://github.com/nv-tlabs/STEAL) ⭐ 481 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2023-10-23 [\[Project-page\]](https://nv-tlabs.github.io/STEAL/)
 
-* 2020-IJCV - Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation [\[Paper\]](https://arxiv.org/abs/2003.03773) [\[Code\]](https://github.com/layumi/Seg-Uncertainty) ⭐ 397 | 🐛 9 | 🌐 Python | 📅 2026-11-24
+* 2020-IJCV - Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation [\[Paper\]](https://arxiv.org/abs/2003.03773) [\[Code\]](https://github.com/layumi/Seg-Uncertainty) ⭐ 396 | 🐛 9 | 🌐 Python | 📅 2026-12-12
 
 * 2018-ICML - MentorNet: Learning Data-Driven Curriculum for Very Deep Neural Networks on Corrupted Labels. [\[Paper\]](https://arxiv.org/abs/1712.05055) [\[Code\]](https://github.com/google/mentornet) ⚠️ Archived
 
 * 2020-NIPS - Early-Learning Regularization Prevents Memorization of Noisy Labels. [\[Paper\]](https://arxiv.org/abs/2007.00151) [\[Code\]](https://github.com/shengliu66/ELR) ⭐ 302 | 🐛 4 | 🌐 Python | 📅 2023-05-22
 
-* 2019-NIPS - Meta-Weight-Net: Learning an Explicit Mapping For Sample Weighting.[\[Paper\]](https://arxiv.org/abs/1902.07379) [\[Code\]](https://github.com/xjtushujun/meta-weight-net) ⭐ 297 | 🐛 8 | 🌐 Python | 📅 2021-12-14
+* 2019-NIPS - Meta-Weight-Net: Learning an Explicit Mapping For Sample Weighting.[\[Paper\]](https://arxiv.org/abs/1902.07379) [\[Code\]](https://github.com/xjtushujun/meta-weight-net) ⭐ 298 | 🐛 8 | 🌐 Python | 📅 2021-12-14
 
-* 2018-ICML - Learning to Reweight Examples for Robust Deep Learning. [\[Paper\]](https://arxiv.org/abs/1803.09050) [\[Code\]](https://github.com/uber-research/learning-to-reweight-examples) ⭐ 271 | 🐛 9 | 🌐 Python | 📅 2019-03-22 [\[Code-Unofficial-PyTorch\]](https://github.com/danieltan07/learning-to-reweight-examples) ⭐ 355 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2019-05-18
+* 2018-ICML - Learning to Reweight Examples for Robust Deep Learning. [\[Paper\]](https://arxiv.org/abs/1803.09050) [\[Code\]](https://github.com/uber-research/learning-to-reweight-examples) ⭐ 272 | 🐛 9 | 🌐 Python | 📅 2019-03-22 [\[Code-Unofficial-PyTorch\]](https://github.com/danieltan07/learning-to-reweight-examples) ⭐ 356 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2019-05-18
 
 * 2019-CVPR - Graph Convolutional Label Noise Cleaner: Train a Plug-and-play Action Classifier for Anomaly Detection. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Zhong_Graph_Convolutional_Label_Noise_Cleaner_Train_a_Plug-And-Play_Action_Classifier_CVPR_2019_paper.html) [\[Code\]](https://github.com/jx-zhong-for-academic-purpose/GCN-Anomaly-Detection) ⭐ 241 | 🐛 16 | 🌐 Python | 📅 2022-07-26
 
@@ -66,7 +66,7 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2019-NIPS - Robust bi-tempered logistic loss based on Bregman divergences. [\[Paper\]](https://arxiv.org/abs/1906.03361) [\[Blog\]](https://ai.googleblog.com/2019/08/bi-tempered-logistic-loss-for-training.html) [\[Code\]](https://github.com/google/bi-tempered-loss) ⚠️ Archived [\[Demo\]](https://google.github.io/bi-tempered-loss/)
 
-* 2020-ICML - Normalized Loss Functions for Deep Learning with Noisy Labels. [\[Paper\]](https://arxiv.org/abs/2006.13554) [\[Code\]](https://github.com/HanxunH/Active-Passive-Losses) ⭐ 142 | 🐛 1 | 🌐 Python | 📅 2024-07-05
+* 2020-ICML - Normalized Loss Functions for Deep Learning with Noisy Labels. [\[Paper\]](https://arxiv.org/abs/2006.13554) [\[Code\]](https://github.com/HanxunH/Active-Passive-Losses) ⭐ 143 | 🐛 1 | 🌐 Python | 📅 2024-07-05
 
 * 2019-CVPR - Probabilistic End-to-end Noise Correction for Learning with Noisy Labels. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Yi_Probabilistic_End-To-End_Noise_Correction_for_Learning_With_Noisy_Labels_CVPR_2019_paper.html) [\[Code\]](https://github.com/yikun2019/PENCIL) ⭐ 139 | 🐛 8 | 🌐 Python | 📅 2019-07-05
 
@@ -102,7 +102,7 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2019-NIPS - Are Anchor Points Really Indispensable in Label-Noise Learning?. [\[Paper\]](https://papers.nips.cc/paper/8908-are-anchor-points-really-indispensable-in-label-noise-learning.pdf) [\[Code\]](https://github.com/xiaoboxia/T-Revision) ⭐ 97 | 🐛 1 | 🌐 Python | 📅 2021-08-18
 
-* 2019-CVPR - Label-Noise Robust Generative Adversarial Networks. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Kaneko_Label-Noise_Robust_Generative_Adversarial_Networks_CVPR_2019_paper.html) [\[Code\]](https://github.com/takuhirok/rGAN) ⭐ 96 | 🐛 1 | 🌐 Python | 📅 2021-06-19
+* 2019-CVPR - Label-Noise Robust Generative Adversarial Networks. [\[Paper\]](http://openaccess.thecvf.com/content_CVPR_2019/html/Kaneko_Label-Noise_Robust_Generative_Adversarial_Networks_CVPR_2019_paper.html) [\[Code\]](https://github.com/takuhirok/rGAN) ⭐ 95 | 🐛 1 | 🌐 Python | 📅 2021-06-19
 
 * 2022-CVPR - Selective-Supervised Contrastive Learning with Noisy Labels. [\[Paper\]](https://arxiv.org/abs/2203.04181) [\[Code\]](https://github.com/ShikunLi/Sel-CL) ⭐ 95 | 🐛 5 | 🌐 Python | 📅 2022-03-28
 
@@ -118,7 +118,7 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2018-CVPR - CleanNet: Transfer Learning for Scalable Image Classifier Training with Label Noise. [\[Paper\]](http://openaccess.thecvf.com/content_cvpr_2018/html/Lee_CleanNet_Transfer_Learning_CVPR_2018_paper.html) [\[Code\]](https://github.com/kuanghuei/clean-net) ⭐ 88 | 🐛 3 | 🌐 Python | 📅 2018-06-26
 
-* 2021-AAAI - Meta Label Correction for Noisy Label Learning. [\[Paper\]](https://www.microsoft.com/en-us/research/publication/meta-label-correction-for-noisy-label-learning/) [\[Code\]](https://github.com/microsoft/MLC) ⭐ 87 | 🐛 5 | 🌐 Python | 📅 2022-09-28
+* 2021-AAAI - Meta Label Correction for Noisy Label Learning. [\[Paper\]](https://www.microsoft.com/en-us/research/publication/meta-label-correction-for-noisy-label-learning/) [\[Code\]](https://github.com/microsoft/MLC) ⭐ 87 | 🐛 6 | 🌐 Python | 📅 2022-09-28
 
 * 2021-ICLR - MoPro: Webly Supervised Learning with Momentum Prototypes. [\[Paper\]](https://openreview.net/forum?id=0-EYBhgw80y) [\[Code\]](https://github.com/salesforce/MoPro) ⚠️ Archived
 
@@ -134,7 +134,7 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2021-ICLR - Robust early-learning: Hindering the memorization of noisy labels. [\[Paper\]](https://openreview.net/forum?id=Eql5b1_hTE4) [\[Code\]](https://github.com/xiaoboxia/CDR) ⭐ 77 | 🐛 0 | 🌐 Python | 📅 2021-06-15
 
-* 2020-NIPS - Disentangling Human Error from the Ground Truth in Segmentation of Medical Images. [\[Paper\]](https://arxiv.org/abs/2007.15963) [\[Code\]](https://github.com/moucheng2017/Learn_Noisy_Labels_Medical_Images) ⭐ 75 | 🐛 5 | 🌐 Python | 📅 2023-04-25
+* 2020-NIPS - Disentangling Human Error from the Ground Truth in Segmentation of Medical Images. [\[Paper\]](https://arxiv.org/abs/2007.15963) [\[Code\]](https://github.com/moucheng2017/Learn_Noisy_Labels_Medical_Images) ⭐ 76 | 🐛 5 | 🌐 Python | 📅 2023-04-25
 
 * 2024-CVPR - SURE: SUrvey REcipes for building reliable and robust deep networks [\[Paper\]](https://openaccess.thecvf.com/content/CVPR2024/papers/Li_SURE_SUrvey_REcipes_for_building_reliable_and_robust_deep_networks_CVPR_2024_paper.pdf) [\[Code\]](https://github.com/YutingLi0606/SURE) ⭐ 75 | 🐛 0 | 🌐 Python | 📅 2025-08-21
 
@@ -146,15 +146,15 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2020-AAAI - Less Is Better: Unweighted Data Subsampling via Influence Function. [\[Paper\]](https://arxiv.org/abs/1912.01321) [\[Code\]](https://github.com/RyanWangZf/Influence_Subsampling) ⭐ 64 | 🐛 1 | 🌐 Python | 📅 2021-04-14
 
-* 2022-CVPR - UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning. [\[Paper\]](https://arxiv.org/pdf/2203.14542v1.pdf) [\[Code\]](https://github.com/nazmul-karim170/unicon-noisy-label) ⭐ 63 | 🐛 3 | 🌐 Python | 📅 2024-10-10
+* 2022-CVPR - UNICON: Combating Label Noise Through Uniform Selection and Contrastive Learning. [\[Paper\]](https://arxiv.org/pdf/2203.14542v1.pdf) [\[Code\]](https://github.com/nazmul-karim170/unicon-noisy-label) ⭐ 63 | 🐛 4 | 🌐 Python | 📅 2026-12-10
 
 * 2020-NIPS - Parts-dependent Label Noise: Towards Instance-dependent Label Noise. [\[Paper\]](https://arxiv.org/abs/2006.07836)[\[Code\]](https://github.com/xiaoboxia/Part-dependent-label-noise) ⭐ 62 | 🐛 1 | 🌐 Python | 📅 2020-12-16
 
 * 2019-ICML - Combating Label Noise in Deep Learning Using Abstention. [\[Paper\]](https://arxiv.org/abs/1905.10964) [\[Code\]](https://github.com/thulas/dac-label-noise) ⭐ 60 | 🐛 6 | 🌐 Python | 📅 2019-12-10
 
-* 2020-Arxiv - ProSelfLC: Progressive Self Label Correction for Training Robust Deep Neural Networks. [\[Paper\]](https://arxiv.org/abs/2005.03788) [\[Code\]](https://github.com/XinshaoAmosWang/ProSelfLC) ⭐ 59 | 🐛 2 | 🌐 HTML | 📅 2022-08-07
+* 2018-ICML - Dimensionality-Driven Learning with Noisy Labels. [\[Paper\]](https://arxiv.org/abs/1806.02612) [\[Code\]](https://github.com/xingjunm/dimensionality-driven-learning) ⭐ 59 | 🐛 9 | 🌐 Python | 📅 2024-06-11
 
-* 2018-ICML - Dimensionality-Driven Learning with Noisy Labels. [\[Paper\]](https://arxiv.org/abs/1806.02612) [\[Code\]](https://github.com/xingjunm/dimensionality-driven-learning) ⭐ 58 | 🐛 9 | 🌐 Python | 📅 2024-06-11
+* 2020-Arxiv - ProSelfLC: Progressive Self Label Correction for Training Robust Deep Neural Networks. [\[Paper\]](https://arxiv.org/abs/2005.03788) [\[Code\]](https://github.com/XinshaoAmosWang/ProSelfLC) ⭐ 59 | 🐛 2 | 🌐 HTML | 📅 2022-08-07
 
 * 2021-CVPR - Joint Noise-Tolerant Learning and Meta Camera Shift Adaptation for Unsupervised Person Re-Identification. [\[Paper\]](https://arxiv.org/abs/2103.04618) [\[Code\]](https://github.com/FlyingRoastDuck/MetaCam_DSCE) ⭐ 58 | 🐛 2 | 🌐 Python | 📅 2022-12-31
 
@@ -272,7 +272,7 @@ A curated list of resources for Learning with Noisy Labels
 
 * 2020-ICLR - Can gradient clipping mitigate label noise?. [\[Paper\]](https://openreview.net/pdf?id=rklB76EKPr) [\[Code\]](https://github.com/dmizr/phuber) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2024-09-03
 
-* 2021-AAAI - From Label Smoothing to Label Relaxation. [\[Paper\]](https://www.aaai.org/AAAI21Papers/AAAI-2191.LienenJ.pdf) [\[Code\]](https://github.com/julilien/LabelRelaxation) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-11-06
+* 2021-AAAI - From Label Smoothing to Label Relaxation. [\[Paper\]](https://www.aaai.org/AAAI21Papers/AAAI-2191.LienenJ.pdf) [\[Code\]](https://github.com/julilien/LabelRelaxation) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-12-09
 
 * 2022-NIPS - MVP-N: A Dataset and Benchmark for Real-World Multi-View Object Classification. [\[Paper\]](https://proceedings.neurips.cc/paper_files/paper/2022/file/819b8452be7d6af1351d4c4f9cbdbd9b-Paper-Datasets_and_Benchmarks.pdf) [\[Code\]](https://github.com/SMNUResearch/MVP-N) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-10-21
 
@@ -536,7 +536,7 @@ A curated list of resources for Learning with Noisy Labels
 
 ## Survey
 
-* 2020 - Learning from Noisy Labels with Deep Neural Networks: A Survey. [\[Paper\]](https://arxiv.org/abs/2007.08199) [\[Project Page\]](https://github.com/songhwanjun/Awesome-Noisy-Labels) ⭐ 574 | 🐛 1 | 📅 2023-02-13
+* 2020 - Learning from Noisy Labels with Deep Neural Networks: A Survey. [\[Paper\]](https://arxiv.org/abs/2007.08199) [\[Project Page\]](https://github.com/songhwanjun/Awesome-Noisy-Labels) ⭐ 573 | 🐛 1 | 📅 2023-02-13
 
 * 2020-SIBGRAPI - A Survey on Deep Learning with Noisy Labels:How to train your model when you cannot trust on the annotations?. [\[Paper\]](https://arxiv.org/abs/2012.03061) [\[Code\]](https://github.com/filipe-research/tutorial_noisylabels) ⭐ 11 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2020-11-06
 
@@ -550,13 +550,13 @@ A curated list of resources for Learning with Noisy Labels
 
 ## Github
 
-* [Advances-in-Label-Noise-Learning](https://github.com/weijiaheng/Advances-in-Label-Noise-Learning) ⭐ 736 | 🐛 1 | 📅 2024-10-18
-* [Awesome-Noisy-Labels](https://github.com/songhwanjun/Awesome-Noisy-Labels) ⭐ 574 | 🐛 1 | 📅 2023-02-13
+* [Advances-in-Label-Noise-Learning](https://github.com/weijiaheng/Advances-in-Label-Noise-Learning) ⭐ 735 | 🐛 1 | 📅 2024-10-18
+* [Awesome-Noisy-Labels](https://github.com/songhwanjun/Awesome-Noisy-Labels) ⭐ 573 | 🐛 1 | 📅 2023-02-13
 * [Deep Learning with Label Noise](https://github.com/gorkemalgan/deep_learning_with_noisy_labels_literature) ⭐ 238 | 🐛 2 | 📅 2021-09-20
 * [Noisy Labels with Jupyter  Notebook](https://github.com/udibr/noisy_labels) ⭐ 119 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2017-04-25
 * [Rankpruning](https://github.com/cgnorthcutt/rankpruning) ⭐ 82 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2022-05-15
 * [Light CNN for Deep Face Recognition, in Tensorflow](https://github.com/yxu0611/Tensorflow-implementation-of-LCNN) ⭐ 78 | 🐛 7 | 🌐 Python | 📅 2018-01-09
-* [Deep Learning for Segmentation When Experts Disagree with Each Other](https://github.com/moucheng2017/Learn_Noisy_Labels_Medical_Images) ⭐ 75 | 🐛 5 | 🌐 Python | 📅 2023-04-25
+* [Deep Learning for Segmentation When Experts Disagree with Each Other](https://github.com/moucheng2017/Learn_Noisy_Labels_Medical_Images) ⭐ 76 | 🐛 5 | 🌐 Python | 📅 2023-04-25
 * [Cleanlab: machine learning python package for learning with noisy labels and finding label errors in datasets](https://github.com/cgnorthcutt/cleanlab) ⭐ 57 | 🐛 0 | 📅 2023-02-01
 * [Multi-tasking Learning With Unreliable Labels](https://github.com/debjitpaul/Multi-tasking_Learning_With_Unreliable_Labels) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2019-06-12
 * [Keras-noisy-lables-finetune](https://github.com/nagash91/keras-noisy-lables-finetune) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2017-02-23
@@ -578,4 +578,4 @@ Some of the above contents are borrowed from [Noisy-Labels-Problem-Collection](h
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
